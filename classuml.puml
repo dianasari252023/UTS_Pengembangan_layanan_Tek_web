@@ -1,0 +1,24 @@
+@startuml diagram
+class Person {
+    String firstName
+    String lastName
+    String sayHello(String name)
+    String sayGoodBye(String name)
+}
+
+object eko
+eko : firstName = "Eko"
+eko : lastName = "Eko"
+
+object joko
+joko : firstName = "Joko"
+joko : lastName = "Nugroho"
+
+object budi
+budi : firstName = "Budi"
+budi : lastName = "Nugraha"
+
+Person --> eko : Create
+Person --> joko : Create
+Person --> budi : Create
+@enduml

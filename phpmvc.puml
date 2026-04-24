@@ -1,0 +1,13 @@
+@startuml diagram
+:User:->[Controller] : request
+[Controller]-->User : response
+[Controller]-->[Model]
+Database "MySQL"{
+    [Table Mahasiswa]
+}
+[Model]-->[Controller]
+[Model]-->[Table Mahasiswa]
+[Table Mahasiswa]-->[Model]
+[Controller]-->[View]
+[View]-->[Controller]
+@enduml
